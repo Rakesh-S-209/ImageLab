@@ -1,0 +1,30 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# JavaScript dependencies and build output
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/coverage/
+**/*.local
+
+# Python environments, bytecode, and test/coverage output
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.coverage
+**/.coverage.*
+**/.mypy_cache/
+**/.ruff_cache/
+**/*.egg-info/
+
+# Logs and local editor/system files
+**/*.log
+logs/
+.DS_Store
+Thumbs.db
+.idea/
